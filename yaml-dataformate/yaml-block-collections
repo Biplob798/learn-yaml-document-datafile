@@ -1,0 +1,18 @@
+key: value
+
+student name: john smith
+student-name: john smith
+student_name: john  smith
+
+
+'key with quotations': 'value in quotation'
+23: "an integer key with a string value"
+'a boolean value': true
+key including three spaces: 3
+a null value: null
+
+student_name: alice john
+student_name: "alice john"
+student_name: 'alice john'
+
+webpage: 'http://www.dolfined.com'

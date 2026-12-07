@@ -1,0 +1,22 @@
+---
+# this is alice john's info
+
+person:
+    name: alice john
+    age: 7
+    gender: 'female'
+    hight: 3.5
+    fav_color: "red"
+    empoyed: false
+    brithday: 2017-02-27
+
+
+
+
+
+
+
+
+
+
+

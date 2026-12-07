@@ -1,0 +1,8 @@
+---
+person:
+  name: alice john
+  age: 7
+  gender: "female"
+
+
+person:{name:"alice john",age:"7",gender:"female"} # mapping

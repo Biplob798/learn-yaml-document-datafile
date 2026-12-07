@@ -1,0 +1,17 @@
+---
+
+students:
+  - mohamad salah
+  - amit gupta
+  - john smith
+
+car_parts:
+  - tires
+  - engine
+  - gas tank
+
+
+person:
+  name: alice john
+  age: 7
+  gender: "female"

@@ -1,0 +1,12 @@
+---
+player_games:
+    - name: john suarez
+    - games_played: 100
+    - injunies:
+        - knee
+        - shoulder
+        - shin
+player_games:
+    - name: john surarez
+    - games_played: 100
+    - injuries: [knee, shoulder,shin]

@@ -1,0 +1,20 @@
+car_parts:
+  - tires
+  - engine
+  - gas tank
+
+car_parts: ["tires", "engine", "gas tank"] # list
+
+
+
+persion: alice john
+
+
+person:
+  name: alice john
+  age: 7
+  gender: "female"
+
+persion:
+  - alice john
+  - 'female'
