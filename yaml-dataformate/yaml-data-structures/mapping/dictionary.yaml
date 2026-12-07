@@ -12,7 +12,18 @@ person:
 
 
 
+player_games:
+    name: john suarez
+    games_played: 7
+    injury_years:
+      knee: 2015
+      shoulder: 2016
+      shin: 2017
 
+player_games:
+    name: john suarez
+    games_played: 7
+    injury_years: {knee: 2015, shoulder: 2016, shin: 2017} # mapping
 
 
 

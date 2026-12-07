@@ -1,0 +1,6 @@
+---
+
+- {name: parshant, age:14}
+- name: shive
+  age: 15
+- [name,age]: [shive, 15]

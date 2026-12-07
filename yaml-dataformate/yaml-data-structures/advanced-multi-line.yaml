@@ -1,0 +1,25 @@
+---
+
+name: john smith
+accomplishment: >
+  This is a multi-line string that will be folded into a single line.
+  It can contain multiple lines of text, but when parsed, it will be treated as a single line.
+  This is useful for long strings that need to be wrapped for readability.
+
+name: jane doe
+accomplishment: |
+  This is a multi-line string that will be preserved as-is, including line breaks.
+  It can contain multiple lines of text, and when parsed, it will retain the line breaks.
+  This is useful for strings that need to maintain their formatting.
+
+
+
+# this so important when we write bash script this so needed
+
+
+bash:
+- |
+  #!/bin/bash
+  echo "Hello, World!"
+  echo "This is a multi-line bash script."
+  echo "It can contain multiple lines of commands."

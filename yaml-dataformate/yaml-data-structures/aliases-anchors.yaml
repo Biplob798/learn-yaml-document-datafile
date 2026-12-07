@@ -1,0 +1,16 @@
+---
+
+anchored_content: &anchored_content
+use_references: *anchor_name
+
+
+
+- step1: &id001
+  instrument: lasik 2000
+  repetition: 1000
+  spotSize: 1mm
+- step2:
+  <<: *id001
+  spotSize: 2mm
+
+
